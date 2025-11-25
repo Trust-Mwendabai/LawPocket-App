@@ -1,0 +1,3 @@
+-keep class androidx.room.** { *; }
+-keep class com.google.firebase.** { *; }
+-dontwarn javax.annotation.**

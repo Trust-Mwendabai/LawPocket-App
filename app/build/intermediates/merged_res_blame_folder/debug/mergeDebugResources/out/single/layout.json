@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\activity_case_management.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\activity_case_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.lawpocket.app-mergeDebugResources-42:/layout/activity_login.xml",
+        "source": "com.lawpocket.app-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\dialog_add_annotation.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\dialog_add_annotation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\dialog_add_case.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\dialog_add_case.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\dialog_citation_generator.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\dialog_citation_generator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\item_annotation.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\item_annotation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\item_article.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\item_article.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\activity_article_detail.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\activity_article_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\item_case.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\item_case.xml"
+    },
+    {
+        "merged": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-mergeDebugResources-42:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\Trust M Mwendabai\\.gradle\\daemon\\8.13\\com.lawpocket.app-main-45:\\layout\\activity_login.xml"
+    }
+]

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "710879604404",
+    "project_id": "lawpocket-b934c",
+    "storage_bucket": "lawpocket-b934c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710879604404:android:bf3d8b1bf7e9fd5926f1e1",
+        "android_client_info": {
+          "package_name": "com.example.lawpocket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5QgJN05-cdBl1Zt8gxoZHQMKtT4h3Wmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

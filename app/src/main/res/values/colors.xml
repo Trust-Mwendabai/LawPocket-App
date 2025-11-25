@@ -1,0 +1,54 @@
+<resources>
+    <!-- Brand colors - Blue primary theme -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_blue_dark">#1976D2</color>
+    <color name="primary_blue_light">#BBDEFB</color>
+    <color name="secondary_accent">#FF6B35</color>
+    <color name="secondary_accent_light">#FFB74D</color>
+    <color name="tertiary_green">#4CAF50</color>
+    <color name="tertiary_purple">#9C27B0</color>
+    
+    <!-- Background colors -->
+    <color name="background_white">#FFFFFF</color>
+    <color name="background_light">#F8F9FA</color>
+    <color name="background_medium">#E3F2FD</color>
+    
+    <!-- Text colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_hint">#BDBDBD</color>
+    
+    <!-- Icon colors -->
+    <color name="icon_inactive">#9E9E9E</color>
+    <color name="icon_active">@color/primary_blue</color>
+    <color name="icon_accent">@color/secondary_accent</color>
+
+    <!-- Neutrals / surfaces -->
+    <color name="surface">@color/background_white</color>
+    <color name="on_surface">@color/text_primary</color>
+    <color name="surface_variant">@color/background_light</color>
+    <color name="on_surface_variant">@color/text_secondary</color>
+    <color name="outline">#E0E0E0</color>
+
+    <!-- Status -->
+    <color name="error">#F44336</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="error_container">#FFEBEE</color>
+    <color name="on_error_container">#B71C1C</color>
+    <color name="success">@color/tertiary_green</color>
+    <color name="warning">#FF9800</color>
+
+    <!-- Legacy -->
+    <color name="black">@color/text_primary</color>
+    <color name="white">@color/background_white</color>
+    
+    <!-- Compatibility aliases for older references -->
+    <color name="brand_primary">@color/primary_blue</color>
+    <color name="brand_secondary">@color/secondary_accent</color>
+    <color name="primary_navy">@color/primary_blue_dark</color>
+    <color name="secondary_gold">@color/secondary_accent</color>
+    <color name="background_light_grey">@color/background_light</color>
+    <color name="text_title">@color/text_primary</color>
+    <color name="text_preview">@color/text_secondary</color>
+</resources>

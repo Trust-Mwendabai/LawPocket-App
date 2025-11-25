@@ -1,0 +1,5 @@
+com.lawpocket.test.app-core-1.6.1-0 C:\Users\Trust M Mwendabai\.gradle\caches\8.13\transforms\67b478c8038bc7485526ee3c2f03e46e\transformed\core-1.6.1\res
+com.lawpocket.test.app-androidTest-1 C:\Users\Trust M Mwendabai\AndroidStudioProjects\LawPocket\app\build\generated\res\resValues\androidTest\debug
+com.lawpocket.test.app-mergeDebugAndroidTestResources-2 C:\Users\Trust M Mwendabai\AndroidStudioProjects\LawPocket\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.lawpocket.test.app-mergeDebugAndroidTestResources-3 C:\Users\Trust M Mwendabai\AndroidStudioProjects\LawPocket\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.lawpocket.test.app-debugAndroidTest-4 C:\Users\Trust M Mwendabai\AndroidStudioProjects\LawPocket\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

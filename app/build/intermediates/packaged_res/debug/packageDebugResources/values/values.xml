@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_light">#F8F9FA</color>
+    <color name="background_light_grey">@color/background_light</color>
+    <color name="background_medium">#E3F2FD</color>
+    <color name="background_white">#FFFFFF</color>
+    <color name="black">@color/text_primary</color>
+    <color name="brand_primary">@color/primary_blue</color>
+    <color name="brand_secondary">@color/secondary_accent</color>
+    <color name="error">#F44336</color>
+    <color name="error_container">#FFEBEE</color>
+    <color name="icon_accent">@color/secondary_accent</color>
+    <color name="icon_active">@color/primary_blue</color>
+    <color name="icon_inactive">#9E9E9E</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#B71C1C</color>
+    <color name="on_surface">@color/text_primary</color>
+    <color name="on_surface_variant">@color/text_secondary</color>
+    <color name="outline">#E0E0E0</color>
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_blue_dark">#1976D2</color>
+    <color name="primary_blue_light">#BBDEFB</color>
+    <color name="primary_navy">@color/primary_blue_dark</color>
+    <color name="secondary_accent">#FF6B35</color>
+    <color name="secondary_accent_light">#FFB74D</color>
+    <color name="secondary_gold">@color/secondary_accent</color>
+    <color name="success">@color/tertiary_green</color>
+    <color name="surface">@color/background_white</color>
+    <color name="surface_variant">@color/background_light</color>
+    <color name="tertiary_green">#4CAF50</color>
+    <color name="tertiary_purple">#9C27B0</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_preview">@color/text_secondary</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_title">@color/text_primary</color>
+    <color name="warning">#FF9800</color>
+    <color name="white">@color/background_white</color>
+    <string name="app_name">LawPocket</string>
+    <style name="TextAppearance.LawPocket.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Body.Small" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primary_blue_dark</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Reading.Body" parent="TextAppearance.LawPocket.Body">
+        <item name="android:textSize">18sp</item>
+        <item name="android:lineSpacingMultiplier">1.6</item>
+        <item name="android:justificationMode">inter_word</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Reading.Body.Large" parent="TextAppearance.LawPocket.Body">
+        <item name="android:textSize">20sp</item>
+        <item name="android:lineSpacingMultiplier">1.7</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Reading.Body.Small" parent="TextAppearance.LawPocket.Body.Small">
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingMultiplier">1.5</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Reading.Headline" parent="TextAppearance.LawPocket.Headline">
+        <item name="android:textSize">28sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="TextAppearance.LawPocket.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Theme.LawPocket" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_blue_light</item>
+        <item name="colorOnPrimaryContainer">@color/primary_blue_dark</item>
+
+        <item name="colorSecondary">@color/secondary_accent</item>
+        <item name="colorOnSecondary">@color/text_on_primary</item>
+        <item name="colorSecondaryContainer">@color/secondary_accent_light</item>
+        <item name="colorOnSecondaryContainer">@color/secondary_accent</item>
+
+        
+        <item name="colorSurface">@color/background_white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/background_light</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/outline</item>
+
+        
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/background_white</item>
+        <item name="colorErrorContainer">@color/error_container</item>
+        <item name="colorOnErrorContainer">@color/on_error_container</item>
+
+        
+        <item name="android:statusBarColor">@color/primary_blue_dark</item>
+        <item name="android:navigationBarColor">@color/primary_blue</item>
+        
+        
+        <item name="materialButtonStyle">@style/Widget.LawPocket.Button</item>
+        <item name="cardViewStyle">@style/Widget.LawPocket.Card</item>
+        <item name="toolbarStyle">@style/Widget.LawPocket.Toolbar</item>
+        <item name="textInputStyle">@style/Widget.LawPocket.TextInputLayout</item>
+        
+        
+        <item name="colorControlHighlight">@color/primary_blue_light</item>
+        <item name="android:colorControlHighlight">@color/primary_blue_light</item>
+        
+        
+        <item name="android:windowAnimationStyle">@style/WindowAnimationTransition</item>
+    </style>
+    <style name="Theme.LawPocket.NoActionBar" parent="Theme.LawPocket"/>
+    <style name="Widget.LawPocket.Button" parent="Widget.Material3.Button">
+        <item name="android:textAppearance">@style/TextAppearance.LawPocket.Button</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="rippleColor">@color/primary_blue_light</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+    <style name="Widget.LawPocket.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:textAppearance">@style/TextAppearance.LawPocket.Button</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="rippleColor">@color/secondary_accent_light</item>
+        <item name="android:elevation">1dp</item>
+    </style>
+    <style name="Widget.LawPocket.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardUseCompatPadding">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="rippleColor">@color/primary_blue_light</item>
+    </style>
+    <style name="Widget.LawPocket.Card.Pressable" parent="Widget.LawPocket.Card">
+        
+    </style>
+    <style name="Widget.LawPocket.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/background_light</item>
+        <item name="chipStrokeColor">@color/primary_blue</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/primary_blue</item>
+        <item name="rippleColor">@color/primary_blue_light</item>
+        <item name="chipCornerRadius">16dp</item>
+    </style>
+    <style name="Widget.LawPocket.ProgressBar" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="trackColor">@color/background_light</item>
+        <item name="indicatorColor">@color/primary_blue</item>
+        <item name="trackCornerRadius">4dp</item>
+    </style>
+    <style name="Widget.LawPocket.ProgressBar.Circular" parent="Widget.Material3.CircularProgressIndicator">
+        <item name="indicatorColor">@color/primary_blue</item>
+        <item name="trackColor">@color/background_light</item>
+    </style>
+    <style name="Widget.LawPocket.RecyclerView" parent="">
+        <item name="android:scrollbars">vertical</item>
+        <item name="android:fadeScrollbars">true</item>
+        <item name="android:scrollbarStyle">insideOverlay</item>
+        <item name="android:scrollbarThumbVertical">@color/primary_blue</item>
+        <item name="android:requiresFadingEdge">vertical</item>
+        <item name="android:fadingEdgeLength">64dp</item>
+    </style>
+    <style name="Widget.LawPocket.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary_blue</item>
+        <item name="boxStrokeWidth">2dp</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="hintTextColor">@color/text_hint</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="startIconTint">@color/primary_blue</item>
+    </style>
+    <style name="Widget.LawPocket.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/primary_blue</item>
+        <item name="titleTextAppearance">@style/TextAppearance.LawPocket.Headline</item>
+        <item name="titleTextColor">@color/text_on_primary</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+    <style name="WindowAnimationTransition">
+        <item name="android:windowEnterAnimation">@anim/slide_in_from_bottom</item>
+        <item name="android:windowExitAnimation">@anim/fade_in</item>
+    </style>
+</resources>
